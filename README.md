@@ -11,8 +11,8 @@ Full-Stack Engineer · Building at Sharkny Studio · Remote
 
 ## ⚡ Power Meter
 Language Mastery <br>
-TypeScript ████████████████░░░░ 77%
-JavaScript ██░░░░░░░░░░░░░░░░░░ 11%
+TypeScript ████████████████░░░░ 77% <br>
+JavaScript ██░░░░░░░░░░░░░░░░░░ 11% <br>
 CSS ██░░░░░░░░░░░░░░░░░░ 10% <br>
 HTML █░░░░░░░░░░░░░░░░░░░ 2% <br>
 Shell █░░░░░░░░░░░░░░░░░░░ 1%
